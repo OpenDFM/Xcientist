@@ -2,7 +2,7 @@
  <img src="assets/logo.png" alt="Xcientist logo" width="70%">
 </p>
 
-<h2 align="center">Externalizing Research Synthesis and Validation in AI Scientists through a Research Harness</h2>
+<h2 align="center">Making AI Scientists Auditable from Evidence to Claim</h2>
 
 <p align="center">
   <a href="https://kotohanon.github.io/Xcientist/"><img src="https://img.shields.io/badge/Project-Website-4C1?logo=githubpages&logoColor=white" alt="Project website"></a>
