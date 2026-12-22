@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
+  <title>First place</title>
+  <rect width="44" height="44" rx="11" fill="#ffebca"/>
+  <g fill="none" stroke="#914917" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="none" d="M13 12H6q0 11 10 11m15-11h7q0 11-10 11M22 27v6"/>
+    <path fill="#ffc654" d="M12 8h20q0 19-10 19T12 8Z"/><path d="m20 15 3-2v8m-3 0h6"/><path fill="#fff" d="M15 36l2-4h10l2 4z"/>
+  </g>
+</svg>

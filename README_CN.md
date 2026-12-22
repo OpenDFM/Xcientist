@@ -17,8 +17,33 @@
 </div>
 
 <p align="center">
-  <img src="assets/overview.jpg" alt="Xcientist system overview" width="100%">
+  <img src="assets/framework.png" alt="Xcientist 的证据图谱如何支持创意生成与实验验证（图 2）" width="100%">
 </p>
+
+## 最新动态
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/news/survey.svg" width="32" height="32" alt=""></td>
+    <td><strong>2026&nbsp;年&nbsp;12&nbsp;月&nbsp;17&nbsp;日</strong></td>
+    <td>《<a href="https://openreview.net/forum?id=Vk08hTbBew">DeepSurvey: Agent-Oriented Automated Survey Generation with Analytical Depth and Citation Reliability</a>》被 <strong>ICLR 2027</strong> 接收。</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/news/cup.svg" width="32" height="32" alt=""></td>
+    <td><strong>2026&nbsp;年&nbsp;11&nbsp;月&nbsp;22&nbsp;日</strong></td>
+    <td>以 Xcientist 为底座的项目“Xcientist：面向自主科学发现的可靠科研智能体系统”获“挑战杯”竞赛 2026 年度中国青年科技创新“揭榜挂帅”擂台赛阿里云专题赛<strong>擂主（特等奖第一名）</strong>。</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/news/ideation.svg" width="32" height="32" alt=""></td>
+    <td><strong>2026&nbsp;年&nbsp;7&nbsp;月&nbsp;9&nbsp;日</strong></td>
+    <td>基于证据图谱（Evidence Graph）的科研创意生成工作《<a href="https://proceedings.colm.cc/paper_files/paper/2026/hash/ab6eba9a853087993addff937c8cec87-Abstract-Conference.html">From Mechanism Discovery to Proposal Closure: Graph-Grounded Hierarchical Search for Scientific Ideation</a>》被 <strong>COLM 2026</strong> 接收。</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/news/release.svg" width="32" height="32" alt=""></td>
+    <td><strong>2026&nbsp;年&nbsp;6&nbsp;月&nbsp;18&nbsp;日</strong></td>
+    <td>我们发布了 <a href="https://github.com/OpenDFM/Xcientist">Xcientist-v1</a> 的代码和配套的<a href="https://arxiv.org/abs/2606.18874v1">技术报告</a>。</td>
+  </tr>
+</table>
 
 ## 目录
 

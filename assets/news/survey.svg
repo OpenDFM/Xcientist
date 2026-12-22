@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
+  <title>DeepSurvey</title>
+  <rect width="44" height="44" rx="11" fill="#d6f3ed"/>
+  <g fill="none" stroke="#116255" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#fff" d="M22 13Q16 9 6 10v22q10-1 16 3 6-4 16-3V10q-10-1-16 3Z"/><path d="M22 13v22M11 16l6 1m-6 5 6 1m-6 4 4 1"/>
+    <circle fill="#9bdfd1" cx="30" cy="18" r="6.8"/><path d="m35 23 4 5m-12-10 2 2 4-5"/>
+  </g>
+</svg>

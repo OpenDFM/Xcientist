@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
+  <title>Code and report</title>
+  <rect width="44" height="44" rx="11" fill="#dceaff"/>
+  <g fill="none" stroke="#1f4e80" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#fff" d="M10 10h18l6 6v19H10z"/><path d="M27 10v7h7M15 16h6"/>
+    <path d="m18 23-4 4 4 4m8-8 4 4-4 4m-3-9-2 10"/><path fill="#92c4ff" d="M7 9h15v4H7z"/>
+  </g>
+</svg>

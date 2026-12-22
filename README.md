@@ -17,8 +17,33 @@
 </div>
 
 <p align="center">
-  <img src="assets/overview.jpg" alt="Xcientist system overview" width="100%">
+  <img src="assets/framework.png" alt="Figure 2. A shared evidence graph connects idea generation and experiment validation in Xcientist." width="100%">
 </p>
+
+## News
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/news/survey.svg" width="32" height="32" alt=""></td>
+    <td><strong>Dec&nbsp;17,&nbsp;2026</strong></td>
+    <td><a href="https://openreview.net/forum?id=Vk08hTbBew">DeepSurvey: Agent-Oriented Automated Survey Generation with Analytical Depth and Citation Reliability</a> was accepted at <strong>ICLR 2027</strong>.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/news/cup.svg" width="32" height="32" alt=""></td>
+    <td><strong>Nov&nbsp;22,&nbsp;2026</strong></td>
+    <td>Our project “Xcientist：面向自主科学发现的可靠科研智能体系统”, built on Xcientist, won <strong>first place (Grand Prize)</strong> in the Alibaba Cloud track of the 2026 Challenge Cup “揭榜挂帅” competition for young innovators in China.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/news/ideation.svg" width="32" height="32" alt=""></td>
+    <td><strong>Jul&nbsp;9,&nbsp;2026</strong></td>
+    <td>Our work on idea generation with the evidence graph, <em><a href="https://proceedings.colm.cc/paper_files/paper/2026/hash/ab6eba9a853087993addff937c8cec87-Abstract-Conference.html">From Mechanism Discovery to Proposal Closure: Graph-Grounded Hierarchical Search for Scientific Ideation</a></em>, was accepted at <strong>COLM 2026</strong>.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/news/release.svg" width="32" height="32" alt=""></td>
+    <td><strong>Jun&nbsp;18,&nbsp;2026</strong></td>
+    <td>We released the <a href="https://github.com/OpenDFM/Xcientist">Xcientist-v1</a> code and the accompanying <a href="https://arxiv.org/abs/2606.18874v1">technical report</a>.</td>
+  </tr>
+</table>
 
 ## Table of Contents
 
