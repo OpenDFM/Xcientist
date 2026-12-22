@@ -22,9 +22,9 @@
 
 ## 📰 News
 
-🔥 **[2026-12-17]** [DeepSurvey: Agent-Oriented Automated Survey Generation with Analytical Depth and Citation Reliability](https://openreview.net/forum?id=Vk08hTbBew) was accepted at **ICLR 2027**.<br>
+🔥 **[2026-12-17]** Our work on automated survey generation, [*DeepSurvey: Agent-Oriented Automated Survey Generation with Analytical Depth and Citation Reliability*](https://openreview.net/forum?id=Vk08hTbBew), was accepted at **ICLR 2027**.<br>
 🔥 **[2026-11-22]** Our Xcientist-based project “Xcientist：面向自主科学发现的可靠科研智能体系统” won **first place (Grand Prize)** in the Alibaba Cloud track of the 2026 Challenge Cup “揭榜挂帅” competition.<br>
-🔥 **[2026-07-09]** Our paper on using the evidence graph to generate research ideas, [From Mechanism Discovery to Proposal Closure: Graph-Grounded Hierarchical Search for Scientific Ideation](https://proceedings.colm.cc/paper_files/paper/2026/hash/ab6eba9a853087993addff937c8cec87-Abstract-Conference.html), was accepted at **COLM 2026**.<br>
+🔥 **[2026-07-09]** Our work on idea generation with the evidence graph, [*From Mechanism Discovery to Proposal Closure: Graph-Grounded Hierarchical Search for Scientific Ideation*](https://proceedings.colm.cc/paper_files/paper/2026/hash/ab6eba9a853087993addff937c8cec87-Abstract-Conference.html), was accepted at **COLM 2026**.<br>
 🔥 **[2026-06-18]** We released the [Xcientist-v1](https://github.com/OpenDFM/Xcientist) code and the accompanying [technical report](https://arxiv.org/abs/2606.18874v1).
 
 ## 📑 Table of Contents
