@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
-  <title>Graph search</title>
-  <rect width="44" height="44" rx="11" fill="#eae3fb"/>
-  <g fill="none" stroke="#5e3a98" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M9 28 21 13l13 13-13 8-12-6m12-15v21"/>
-    <g fill="#fff"><circle cx="9" cy="28" r="4"/><circle cx="34" cy="26" r="4"/><circle cx="21" cy="34" r="4"/></g>
-    <path fill="#ffdb82" d="M18 19c0-3-4-3-4-8a7 7 0 0 1 14 0c0 5-4 5-4 8z"/><path d="M19 22h4M31 8l2-2m-2 8h3M11 8 9 6m2 8H8"/>
-  </g>
-</svg>
